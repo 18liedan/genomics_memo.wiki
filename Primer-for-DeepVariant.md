@@ -98,7 +98,7 @@ bash run_deepvariant.sh
 
 #### 5. Post-Processing
 
-- **Output Files**: After DeepVariant completes, you'll have a VCF file (`[output.vcf.gz](https://ai.tinybio.cloud/chat/6fc5ae80-fa64-4d24-82db-dd7b7ca47963)`) and optionally a GVCF file (`[output.g.vcf.gz](https://ai.tinybio.cloud/chat/6fc5ae80-fa64-4d24-82db-dd7b7ca47963)`) in your output directory.
+- **Output Files**: After DeepVariant completes, you'll have a VCF file (output.vcf.gz) and optionally a GVCF file (output.g.vcf.gz) in your output directory.
 - **Validation**: Validate the VCF file using tools like `bcftools` or `vcftools` to ensure the quality of the variant calls.
 
 ### Summary
