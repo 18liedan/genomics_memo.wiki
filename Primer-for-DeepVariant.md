@@ -13,7 +13,7 @@ DeepVariant can be run using Docker, Singularity, or directly from a pre-built b
 2. **Pull the DeepVariant Singularity Image**: Use Singularity to pull the DeepVariant image from Docker Hub.
 `singularity pull docker://google/deepvariant:latest`
 
-3. This command will create a Singularity image file (deepvariant_latest.sif (https://ai.tinybio.cloud/chat/6fc5ae80-fa64-4d24-82db-dd7b7ca47963)) in your current directory.
+3. This command will create a Singularity image file (deepvariant_latest.sif) in your current directory.
 
 #### 2. Prepare Input Files
 - **Reference Genome**: Ensure you have a reference genome file in FASTA format. It should be indexed with BWA and have a corresponding `.fai` index file.
