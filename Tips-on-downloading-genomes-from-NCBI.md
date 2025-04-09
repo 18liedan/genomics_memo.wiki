@@ -1,4 +1,4 @@
-updated: April 9th, 2025
+Last updated: April 9th, 2025
 
 ### download NCBI genomes via command line
 #### schematic diagram:
