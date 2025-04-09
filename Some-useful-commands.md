@@ -1,4 +1,4 @@
-##### keyboard shortcuts
+### keyboard shortcuts
 control＋A 行の先頭までカーソルを移動
 control + E 行の最後までカーソルを移動
 control + K カーソルより後ろの文字を削除
@@ -11,18 +11,19 @@ alt + ← 同上
 command1 & command2: execute command2 after execution of command1 has finished
 command1 && command2: execute command2 only if execution of command1 has finished successfully
 command1 || command2: execute command2 only if execution of command1 has finished unsuccessfully
-##### useful commands for frequent use
+
+### useful commands for frequent use
 `echo $UID`  shows UID in ssh server
 `htop` checks CPU/RAM/etc. usage
 `free -h` checks RAM usage summary
 `lscpu` shows CPU details
 
-##### move files without third party GUI
+### move files without third party GUI
 ```
 scp -P 22 file.ext liedan@gw.ddbj.nig.ac.jp:~/directory
 ```
 
-##### filezilla set ssh key file
+### filezilla set ssh key file
 1. Select **Edit › Settings… › Connection › SFTP**
 2. Press the **Add key file…** button
 3. Press Command-Shift-G to bring up a path selection window and type `~/.ssh`
@@ -34,7 +35,7 @@ scp -P 22 file.ext liedan@gw.ddbj.nig.ac.jp:~/directory
 9. If the file has a password, enter in the **Password** field.
 10. Click **Connect** and you see your files.
 
-##### tmux for avoiding crashing
+### tmux for avoiding crashing
 ```
 #for example
 ssh a002
@@ -47,17 +48,17 @@ tmux new -s session250203
 #go back to session
 tmux attach-session -t session250203
 ```
-##### nohup usage
+### nohup usage
 ```
 nohup bash -c 'command here' > output.log
 #e.g. combined with for loop
 nohup bash -c 'for accession in $(cut -f 2 PRJDB13385-info.tsv); do printf "\n  Working on: ${accession}\n\n"; fasterq-dump --split-files ${accession} -e 16 -p; done' > PRJDB13385_output.log
 ```
-##### splitting big fasta into smaller ones
+### splitting big fasta into smaller ones
 ```
 awk 'BEGIN {n_seq=0;} /^>/ {if(n_seq%1000==0){file=sprintf("myseq%d.fa",n_seq);} print >> file; n_seq++; next;} { print >> file; }' < sequences.fa
 ```
-##### changing fastq to fasta
+### changing fastq to fasta
 on a linux:
 `cat input.fastq | awk 'NR % 4 == 1 {print ">" $0 } NR % 4 == 2 {print $0}' > output.fasta`
 
