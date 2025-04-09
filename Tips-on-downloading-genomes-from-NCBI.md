@@ -1,6 +1,7 @@
 ### download NCBI genomes via command line
-##### schematic diagram:
+#### schematic diagram:
 https://www.ncbi.nlm.nih.gov/datasets/docs/v2/datasets_schema_taxonomy.svg
+
 
 1. NCBI datasets: https://www.ncbi.nlm.nih.gov/datasets/docs/v2/command-line-tools/download-and-install/
 ```
