@@ -1,4 +1,5 @@
-TinyBio（生成AI）による解説
+This is a description created by TinyBio (April 9th, 2025)
+
 ### Hard Filtering with GATK VariantFiltration
 
 The `VariantFiltration` command applies a series of filters to your VCF file based on specific quality metrics. Here's what each filter does:
