@@ -1,3 +1,5 @@
+updated: April 9th, 2025
+
 ### keyboard shortcuts
 control＋A 行の先頭までカーソルを移動
 control + E 行の最後までカーソルを移動
