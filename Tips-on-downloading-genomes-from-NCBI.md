@@ -1,4 +1,7 @@
-##### download NCBI genomes via command line
+### download NCBI genomes via command line
+##### schematic diagram:
+https://www.ncbi.nlm.nih.gov/datasets/docs/v2/datasets_schema_taxonomy.svg
+
 1. NCBI datasets: https://www.ncbi.nlm.nih.gov/datasets/docs/v2/command-line-tools/download-and-install/
 ```
 conda create -n ncbi_datasets
@@ -9,8 +12,6 @@ for example, download Agano:
 ```
 datasets download genome accession GCA_030162315.1
 ```
-https://www.ncbi.nlm.nih.gov/datasets/docs/v2/datasets_schema_taxonomy.svg
-
 2. SRA toolkit
 ``` 
 wget https://ftp-trace.ncbi.nlm.nih.gov/sra/sdk/3.2.0/sratoolkit.3.2.0-centos_linux64.tar.gz #switch to ubuntu
