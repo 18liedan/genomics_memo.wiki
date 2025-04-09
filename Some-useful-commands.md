@@ -2,17 +2,29 @@ Last updated: April 9th, 2025
 
 ### keyboard shortcuts
 control＋A 行の先頭までカーソルを移動
+
 control + E 行の最後までカーソルを移動
+
 control + K カーソルより後ろの文字を削除
+
 control + L 現在の行が一番上になるように画面をスクロール（画面のクリア）
+
 control + H 直前の1文字を削除（backspace と同じ）
+
 control + D カーソルの位置の文字を削除（何も入力されていない時に行うとログアウト）
+
 alt + → 単語の区切れ目までカーソルを移動
+
 alt + ← 同上
+
 | : "pipe". It is used to pipe one command into another. That is, it directs the output from the first command into the input for the second command.
+
 command1 & command2: execute command2 after execution of command1 has finished
+
 command1 && command2: execute command2 only if execution of command1 has finished successfully
+
 command1 || command2: execute command2 only if execution of command1 has finished unsuccessfully
+
 
 ### useful commands for frequent use
 `echo $UID`  shows UID in ssh server
