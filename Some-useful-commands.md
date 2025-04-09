@@ -28,8 +28,11 @@ command1 || command2: execute command2 only if execution of command1 has finishe
 
 ### useful commands for frequent use
 `echo $UID`  shows UID in ssh server
+
 `htop` checks CPU/RAM/etc. usage
+
 `free -h` checks RAM usage summary
+
 `lscpu` shows CPU details
 
 ### move files without third party GUI
