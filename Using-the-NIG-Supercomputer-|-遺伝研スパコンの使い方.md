@@ -1,7 +1,7 @@
 Basic information about the NIG supercomputer and how to use it.
 遺伝研スパコンの基本的な使い方をまとめました。
 
-Last updated: April 9, 2025
+Last updated: January 11, 2026
 
 ## General usage | 使い方
 #### Steps on getting account, etc. | 利用開始までの流れはこちら
@@ -76,6 +76,18 @@ Vendor ID:                AuthenticAMD
     CPU min MHz:          1500.0000
     BogoMIPS:             4799.87
 ```
+or more simply,
+`nproc` determines the number of processing units (CPU cores/threads) available | 使用できるプロセッシングユニットを簡単に表示してくれる
+
 #### RAM | メモリ：
 Command to check available RAM:
-`free -h`
+`cat /proc/meminfo` gives you the RAM for your node 自分のノードのメモリを見せてくれる
+`free -h` checks RAM usage summary メモリの使用に関してまとめてくれる
+
+#### Resource allocation for my node | 自分のノードのスペックに合わせたCPUやメモリの分配
+(Optimized for NIG supercomputer node: 1.5TB RAM / 192 Cores)
+```
+MAX_JOBS=12              # 12 samples at a time
+THREADS_PER_JOB=16       # 12 * 16 = 192 cores (Full utilization)
+JAVA_OPTS="-Xmx64g"      # 12 * 64GB = 768GB (Uses half your RAM, very safe)
+```
