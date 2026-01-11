@@ -40,6 +40,22 @@ command1 || command2: execute command2 only if execution of command1 has finishe
 scp -P 22 file.ext liedan@gw.ddbj.nig.ac.jp:~/directory
 ```
 
+### permanent path export:
+```
+echo 'export PATH="/lustre10/home/liedan/bwa-mem2-2.2.1_x64-linux/:${PATH}"' >> ~/.bashrc
+
+echo 'export PATH="/lustre10/home/liedan/gatk-4.6.1.0/:${PATH}"' >> ~/.bashrc
+
+echo 'export PATH="/lustre10/home/liedan/admixture_linux-1.3.0/:${PATH}"' >> ~/.bashrc
+
+echo 'export PATH="/lustre10/home/liedan/angsd/:${PATH}"' >> ~/.bashrc
+
+echo 'export PATH="/lustre10/home/liedan/RepeatMasker/:${PATH}"' >> ~/.bashrc
+
+#refresh session
+source ~/.bashrc
+```
+
 ### filezilla set ssh key file
 1. Select **Edit › Settings… › Connection › SFTP**
 2. Press the **Add key file…** button
