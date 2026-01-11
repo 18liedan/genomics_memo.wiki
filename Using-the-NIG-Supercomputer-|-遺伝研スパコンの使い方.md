@@ -84,8 +84,8 @@ Command to check available RAM:
 `cat /proc/meminfo` gives you the RAM for your node 自分のノードのメモリを見せてくれる
 `free -h` checks RAM usage summary メモリの使用に関してまとめてくれる
 
-## Resource allocation for my node | 自分のノードのスペックに合わせたCPUやメモリの分配
-(Optimized for NIG supercomputer node: 1.5TB RAM / 192 Cores)
+## Resource allocation for my node | ノードのスペックに合わせたCPUやメモリの分配
+(Optimized for *my* NIG supercomputer node: 1.5TB RAM / 192 Cores)
 ```
 MAX_JOBS=12              # 12 samples at a time
 THREADS_PER_JOB=16       # 12 * 16 = 192 cores (Full utilization)
