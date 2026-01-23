@@ -38,7 +38,7 @@ Usually, the PI of the lab will be the representative of the group, and in total
 Apply for more storage here: https://sc.ddbj.nig.ac.jp/application/resource_extension
 
 Command for checking your storage (this example is for my "liedan" account):
-`lfs quota -u liedan /home/liedan
+`lfs quota -u liedan /home/liedan`
 (More details here: https://sc.ddbj.nig.ac.jp/guides/hardware/ga_lustre/)
 #### CPU：
 | Category                  | Value              | Explanation                                                     |
